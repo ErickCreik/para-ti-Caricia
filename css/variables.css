@@ -1,0 +1,90 @@
+:root {
+  --paper: #faf2ff;
+  --paper-2: #efe2ff;
+  --ink: #1b1224;
+  --ink-soft: #543d68;
+  --rose: #9333ea;
+  --rose-soft: rgba(147, 51, 234, .14);
+  --brass: #c026d3;
+  --rule: rgba(27, 18, 36, .14);
+  --card-bg: #fffaff;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --glow: rgba(147, 51, 234, .26);
+
+  --bg-a: rgba(192, 132, 252, .34);
+  --bg-b: rgba(232, 121, 249, .24);
+  --bg-top: #faf2ff;
+  --bg-bot: #efe2ff;
+  --badge-sec: "CARTA · LILA DE INICIO";
+}
+
+body[data-sec="carta"] {
+  --rose: #9333ea; --rose-soft: rgba(147, 51, 234, .14); --brass: #c026d3; --glow: rgba(147, 51, 234, .28);
+  --bg-a: rgba(192, 132, 252, .35); --bg-b: rgba(232, 121, 249, .24);
+  --bg-top: #faf2ff; --bg-bot: #efe2ff;
+  --badge-sec: "CARTA · LILA BRUMA";
+}
+
+body[data-sec="carta-ti"] {
+  --rose: #8b5cf6; --rose-soft: rgba(139, 92, 246, .15); --brass: #a855f7; --glow: rgba(139, 92, 246, .30);
+  --bg-a: rgba(216, 180, 254, .38); --bg-b: rgba(240, 171, 252, .26);
+  --bg-top: #fcf5ff; --bg-bot: #eedcff;
+  --badge-sec: "CARTA PARA TI · LILA ALMA";
+}
+
+body[data-sec="historia"] {
+  --rose: #7e22ce; --rose-soft: rgba(126, 34, 206, .15); --brass: #a855f7; --glow: rgba(126, 34, 206, .28);
+  --bg-a: rgba(168, 85, 247, .34); --bg-b: rgba(129, 140, 248, .24);
+  --bg-top: #f5efff; --bg-bot: #e4d4ff;
+  --badge-sec: "HISTORIA · LILA CREPÚSCULO";
+}
+
+body[data-sec="razones"] {
+  --rose: #a855f7; --rose-soft: rgba(168, 85, 247, .15); --brass: #db2777; --glow: rgba(168, 85, 247, .30);
+  --bg-a: rgba(217, 70, 239, .30); --bg-b: rgba(192, 132, 252, .32);
+  --bg-top: #fdf2ff; --bg-bot: #f3dcff;
+  --badge-sec: "RAZONES · LILA ORQUÍDEA";
+}
+
+body[data-sec="fotos"] {
+  --rose: #6b21a8; --rose-soft: rgba(107, 33, 168, .15); --brass: #9333ea; --glow: rgba(107, 33, 168, .28);
+  --bg-a: rgba(139, 92, 246, .30); --bg-b: rgba(167, 139, 250, .26);
+  --bg-top: #f3ecff; --bg-bot: #dfd0ff;
+  --badge-sec: "RECUERDOS · LILA VIOLETA";
+}
+
+body[data-sec="tiempo"] {
+  --rose: #86198f; --rose-soft: rgba(134, 25, 143, .15); --brass: #c026d3; --glow: rgba(134, 25, 143, .28);
+  --bg-a: rgba(232, 121, 249, .30); --bg-b: rgba(168, 85, 247, .24);
+  --bg-top: #fcf0ff; --bg-bot: #edd4ff;
+  --badge-sec: "TIEMPO · LILA MAGENTA";
+}
+
+body[data-sec="detalles"] {
+  --rose: #7e22ce; --rose-soft: rgba(126, 34, 206, .15); --brass: #9333ea; --glow: rgba(126, 34, 206, .28);
+  --bg-a: rgba(196, 181, 253, .34); --bg-b: rgba(192, 132, 252, .26);
+  --bg-top: #f7f2ff; --bg-bot: #e7d9ff;
+  --badge-sec: "LO QUE CUIDO · LILA LAVANDA";
+}
+
+body[data-sec="sorpresas"] {
+  --rose: #581c87; --rose-soft: rgba(88, 28, 135, .16); --brass: #c026d3; --glow: rgba(88, 28, 135, .30);
+  --bg-a: rgba(192, 132, 252, .36); --bg-b: rgba(232, 121, 249, .28);
+  --bg-top: #f6ecff; --bg-bot: #e2cbff;
+  --badge-sec: "SORPRESAS · LILA REAL";
+}
+
+body[data-sec="domingo20"] {
+  --rose: #6d28d9; --rose-soft: rgba(109, 40, 217, .16); --brass: #a855f7; --glow: rgba(109, 40, 217, .30);
+  --bg-a: rgba(139, 92, 246, .34); --bg-b: rgba(192, 132, 252, .28);
+  --bg-top: #f2ecff; --bg-bot: #dcd0ff;
+  --badge-sec: "DOMINGO 20 · LILA ÍNDIGO";
+}
+
+body[data-sec="pregunta"] {
+  --rose: #701a75; --rose-soft: rgba(112, 26, 117, .16); --brass: #c026d3; --glow: rgba(112, 26, 117, .32);
+  --bg-a: rgba(217, 70, 239, .32); --bg-b: rgba(147, 51, 234, .28);
+  --bg-top: #fdf0ff; --bg-bot: #ead0ff;
+  --badge-sec: "ENAMORADA · LILA CORAZÓN";
+}
